@@ -1,4 +1,4 @@
-# Hi, I'm Davy 👋
+# Hi, I'm Davy 
 
 I am a Computer Science student at Pepperdine University passionate about creating useful tools from the ground up. I love turning complex problems into clean, functional software.
 
@@ -46,7 +46,3 @@ A financial simulation tool that models thousands of possible portfolio outcomes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/davy-williams-460956339)  
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davy.renee11@gmail.com)
-
----
-
-![Davy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=D97v121&show_icons=true&theme=default&hide_border=true)
