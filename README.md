@@ -1,6 +1,6 @@
 # Hi, I'm Davy 👋
 
-I amm a Computer Science student at Pepperdine University passionate about creating useful tools from the ground up. I love turning complex problems into clean, functional software.
+I am a Computer Science student at Pepperdine University passionate about creating useful tools from the ground up. I love turning complex problems into clean, functional software.
 
 ---
 
